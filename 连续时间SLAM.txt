@@ -1,0 +1,30 @@
+# 虚拟机：
+
+[VMware虚拟机中安装Ubuntu18.04（linux发行版）【超详细图文教程】_vmware安装ubuntu18.04-CSDN博客](https://blog.csdn.net/weixin_43290551/article/details/125954709)
+
+[VMware 中如何全屏显示虚拟机界面 - 知乎](https://zhuanlan.zhihu.com/p/60422507)
+
+[VMware虚拟机和主机间复制粘贴共享剪贴板 - 知乎](https://zhuanlan.zhihu.com/p/665154528)
+
+[VMware虚拟机扩容磁盘，有很详细图文_虚拟机硬盘空间-CSDN博客](https://blog.csdn.net/hktkfly6/article/details/123302335)
+
+[Ubuntu出现： Please remove the installation medium then reboot + Ubuntu 18.04 一直卡在黑屏-CSDN博客](https://blog.csdn.net/weixin_42081389/article/details/104072902)
+
+[主机与VMware虚拟机共享文件夹：解决虚拟机找不到共享文件夹问题 - 知乎](https://zhuanlan.zhihu.com/p/650638983)
+
+# Coco-LIC
+
+[Ubuntu20.04运行Coco-LIC代码以及问题整理_coco-lic github-CSDN博客](https://blog.csdn.net/qq_57970755/article/details/139934892)
+
+[Ubuntu20.04安装Ceres库-CSDN博客](https://blog.csdn.net/little_white138/article/details/142443296)
+
+[yaml-cpp库的编译&安装 - 知乎](https://zhuanlan.zhihu.com/p/626825665)
+
+[B-Spline for SLAM - CGABC](https://cgabc.xyz/posts/1022444e/)
+
+[连续时间与离散时间的基于视觉的SLAM：对比研究_连续时间slam-CSDN博客](https://blog.csdn.net/qq_40301351/article/details/143644857)
+
+# 代码：
+
+[APRIL-ZJU/Coco-LIC: [RA-L 2023\] Coco-LIC: Continuous-Time Tightly-Coupled LiDAR-Inertial-Camera Odometry using Non-Uniform B-spline](https://github.com/APRIL-ZJU/Coco-LIC)
+
